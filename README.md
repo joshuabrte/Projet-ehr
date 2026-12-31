@@ -1,9 +1,3 @@
-# Hospital EHR Data Service
-
-Joshua Breteau, M2 Data Management in Biosciences
-
-This project loads patient records (FHIR R4 JSON files) into a SQLite database and gives access to them with a REST API made with FastAPI. The patients are synthetic, they come from Synthea.
-
 ## Files
 
 - `data/`: the JSON files, one per patient
